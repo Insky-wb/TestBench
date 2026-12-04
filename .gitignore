@@ -1,0 +1,9 @@
+# Qoder 会话工具产物（非项目内容，会自动重新生成）
+.qoder-credits/
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
